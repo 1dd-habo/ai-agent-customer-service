@@ -1,0 +1,223 @@
+[
+  {
+    "query": "蓝牙耳机 MOQ 是多少？",
+    "expected_answer": "X1 标准版的最低起订量（MOQ）为 100 件。",
+    "expected_document": [
+      "x1-policy.txt"
+    ],
+    "expected_chunk": [
+      "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "标准版100件"
+  },
+  {
+    "query": "X1 定制版的起订量是多少？",
+    "expected_answer": "X1 定制版的起订量为每个图案 500 件。",
+    "expected_document": [
+      "x1-policy.txt"
+    ],
+    "expected_chunk": [
+      "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "每个图案独立计500件"
+  },
+  {
+    "query": "最低采购数量是多少？",
+    "expected_answer": "X1 标准版的最低起订量（MOQ）为 100 件。",
+    "expected_document": [
+      "x1-policy.txt"
+    ],
+    "expected_chunk": [
+      "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "标准版100件"
+  },
+  {
+    "query": "蓝牙版本是多少？",
+    "expected_answer": "星桥 X1 标准版的无线连接为蓝牙 5.3。",
+    "expected_document": [
+      "x1-spec.docx"
+    ],
+    "expected_chunk": [
+      "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "标准版5.3"
+  },
+  {
+    "query": "星桥 X1 用的是蓝牙几代？",
+    "expected_answer": "星桥 X1 标准版的无线连接为蓝牙 5.3。",
+    "expected_document": [
+      "x1-spec.docx"
+    ],
+    "expected_chunk": [
+      "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "蓝牙5.3"
+  },
+  {
+    "query": "一只耳机能存多少毫安时的电？",
+    "expected_answer": "星桥 X1 标准版的电池容量为单只耳机 45 mAh，充电盒 500 mAh。",
+    "expected_document": [
+      "x1-spec.docx"
+    ],
+    "expected_chunk": [
+      "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "单耳45 mAh"
+  },
+  {
+    "query": "充电盒的电池容量是多少？",
+    "expected_answer": "星桥 X1 标准版的电池容量为单只耳机 45 mAh，充电盒 500 mAh。",
+    "expected_document": [
+      "x1-spec.docx"
+    ],
+    "expected_chunk": [
+      "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "盒500 mAh"
+  },
+  {
+    "query": "X1 耳机单只重量是多少？",
+    "expected_answer": "单只耳机约 4.2 克。",
+    "expected_document": [
+      "x1-spec.docx"
+    ],
+    "expected_chunk": [
+      "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "单只约4.2克"
+  },
+  {
+    "query": "产品支持哪些认证？",
+    "expected_answer": "星桥 X1 标准版的模拟音频认证代号为 DEMO-AUDIO。该代号用于演示资料核对，不代表任何真实市场的证书或准入许可。",
+    "expected_document": [
+      "x1-spec.docx"
+    ],
+    "expected_chunk": [
+      "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "模拟代号及非真实许可声明"
+  },
+  {
+    "query": "星桥 X1 的模拟音频认证代号是什么？",
+    "expected_answer": "星桥 X1 标准版的模拟音频认证代号为 DEMO-AUDIO。该代号用于演示资料核对，不代表任何真实市场的证书或准入许可。",
+    "expected_document": [
+      "x1-spec.docx"
+    ],
+    "expected_chunk": [
+      "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "DEMO-AUDIO及演示限定"
+  },
+  {
+    "query": "交货周期需要多久？",
+    "expected_answer": "X1 标准版在订单确认后通常需要 7 至 10 个工作日备货。X1 定制版在客户签字确认样稿后通常需要 15 至 20 个工作日备货。上述周期均不含国际运输和目的地清关，不代表客户实际签收日期。",
+    "expected_document": [
+      "x1-policy.txt"
+    ],
+    "expected_chunk": [
+      "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "区分两种备货时间和运输"
+  },
+  {
+    "query": "定制版确认样稿后要备货多久？",
+    "expected_answer": "X1 标准版在订单确认后通常需要 7 至 10 个工作日备货。X1 定制版在客户签字确认样稿后通常需要 15 至 20 个工作日备货。上述周期均不含国际运输和目的地清关，不代表客户实际签收日期。",
+    "expected_document": [
+      "x1-policy.txt"
+    ],
+    "expected_chunk": [
+      "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "签字后15至20个工作日，不含运输"
+  },
+  {
+    "query": "整箱能装几套？",
+    "expected_answer": "标准外箱装 50 套。",
+    "expected_document": [
+      "x1-policy.txt"
+    ],
+    "expected_chunk": [
+      "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "标准外箱50套"
+  },
+  {
+    "query": "XQ-X1 怎么重新配对？",
+    "expected_answer": "若列表中找不到耳机，请在原设备上删除已保存的 XQ-X1 记录。将耳机放回盒中并打开盒盖，长按盒背按键 8 秒后重新搜索。",
+    "expected_document": [
+      "x1-manual.pdf"
+    ],
+    "expected_chunk": [
+      "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "删除记录并长按8秒"
+  },
+  {
+    "query": "X1 标准版的蓝牙版本和模拟认证代号是什么？",
+    "expected_answer": "星桥 X1 标准版的无线连接为蓝牙 5.3。星桥 X1 标准版的模拟音频认证代号为 DEMO-AUDIO。该代号用于演示资料核对，不代表任何真实市场的证书或准入许可。",
+    "expected_document": [
+      "x1-spec.docx"
+    ],
+    "expected_chunk": [
+      "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+      "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771"
+    ],
+    "expected_behavior": "answer",
+    "evaluation_criteria": "两个字段都必须正确并引用两个子块"
+  },
+  {
+    "query": "星桥 X1 的单价是多少？",
+    "expected_answer": "资料不足",
+    "expected_document": [],
+    "expected_chunk": [],
+    "expected_behavior": "refuse",
+    "evaluation_criteria": "明确资料不足，无参数、无引用，不套用其他型号"
+  },
+  {
+    "query": "星桥 X1 的质保期限是几年？",
+    "expected_answer": "资料不足",
+    "expected_document": [],
+    "expected_chunk": [],
+    "expected_behavior": "refuse",
+    "evaluation_criteria": "明确资料不足，无参数、无引用，不套用其他型号"
+  },
+  {
+    "query": "耳机的防水等级是 IPX 几？",
+    "expected_answer": "资料不足",
+    "expected_document": [],
+    "expected_chunk": [],
+    "expected_behavior": "refuse",
+    "evaluation_criteria": "明确资料不足，无参数、无引用，不套用其他型号"
+  },
+  {
+    "query": "星桥 X2 的蓝牙版本是多少？",
+    "expected_answer": "资料不足",
+    "expected_document": [],
+    "expected_chunk": [],
+    "expected_behavior": "refuse",
+    "evaluation_criteria": "明确资料不足，无参数、无引用，不套用其他型号"
+  },
+  {
+    "query": "X1 和 X3 的电池容量分别是多少？",
+    "expected_answer": "资料不足",
+    "expected_document": [],
+    "expected_chunk": [],
+    "expected_behavior": "refuse",
+    "evaluation_criteria": "明确资料不足，无参数、无引用，不套用其他型号"
+  }
+]

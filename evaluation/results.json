@@ -1,0 +1,1856 @@
+{
+  "started": "2026-12-18T14:51:24.528577+08:00",
+  "model": "deepseek-flash",
+  "encoder": "bge-m3",
+  "reranker": "bge-reranker-large",
+  "threshold": 0.01,
+  "top_n": 3,
+  "results": [
+    {
+      "query": "蓝牙耳机 MOQ 是多少？",
+      "retrieval_s": 20.77713619999122,
+      "response_s": 21.68973869999172,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "36b2b8fc4cdd79c4afcb74c43c8d015f00f7a6874de2d10cc49d9f71fd20343e",
+            "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+            "parent_id": "765a855f1276d2706d0309e3753b4a999f570d65bf9bcd9eec11be0c51cb10f6",
+            "source": "x1-policy.txt",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "X1 标准版的最低起订量（MOQ）为 100 件。",
+        "details": {
+          "topic": "moq",
+          "minimum_order_quantity": 100
+        },
+        "session_id": "eval-1",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 644,
+          "output_tokens": 19,
+          "total_tokens": 663,
+          "input_token_details": {
+            "cache_read": 510
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.019013199998880737,
+      "top5": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6982153058052063
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6843512058258057
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.6716662049293518
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.661858856678009
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.6497196555137634
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 0.5,
+        "doc_recall5": 1.0,
+        "doc_rr5": 0.5,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "hybrid_rank": 2,
+          "score": 0.7076067921590646,
+          "selected": true
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 1,
+          "score": 0.0066669319312806586,
+          "selected": false
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "hybrid_rank": 3,
+          "score": 0.0016678823271748684,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "X1 定制版的起订量是多少？",
+      "retrieval_s": 19.743213699999615,
+      "response_s": 20.830871500002104,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "36b2b8fc4cdd79c4afcb74c43c8d015f00f7a6874de2d10cc49d9f71fd20343e",
+            "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+            "parent_id": "765a855f1276d2706d0309e3753b4a999f570d65bf9bcd9eec11be0c51cb10f6",
+            "source": "x1-policy.txt",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "X1 定制版的起订量为每个图案 500 件。",
+        "details": {
+          "topic": "moq",
+          "minimum_order_quantity": 500
+        },
+        "session_id": "eval-2",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 639,
+          "output_tokens": 15,
+          "total_tokens": 654,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006896300008520484,
+      "top5": [
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.7163342237472534
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6860904097557068
+        },
+        {
+          "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+          "source": "x1-policy.txt",
+          "score": 0.6668676137924194
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6504480242729187
+        },
+        {
+          "chunk_id": "2dd49e7b56504fb1da380b04331822d8e9cdbe24c051898db1c13d43d75c51bb",
+          "source": "x1-policy.txt",
+          "score": 0.3791002631187439
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "hybrid_rank": 1,
+          "score": 0.9976586593489525,
+          "selected": true
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "hybrid_rank": 2,
+          "score": 0.9960392124697902,
+          "selected": true
+        },
+        {
+          "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+          "hybrid_rank": 3,
+          "score": 0.46405139260020306,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "query": "最低采购数量是多少？",
+      "retrieval_s": 20.79853389998607,
+      "response_s": 21.962795400002506,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "36b2b8fc4cdd79c4afcb74c43c8d015f00f7a6874de2d10cc49d9f71fd20343e",
+            "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+            "parent_id": "765a855f1276d2706d0309e3753b4a999f570d65bf9bcd9eec11be0c51cb10f6",
+            "source": "x1-policy.txt",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "根据商品资料，X1 标准版的最低起订量（MOQ）为 100 件。",
+        "details": {
+          "topic": "moq",
+          "minimum_order_quantity": 100
+        },
+        "session_id": "eval-3",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 642,
+          "output_tokens": 23,
+          "total_tokens": 665,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006353699995088391,
+      "top5": [
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6868261694908142
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.6541765928268433
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.6512349843978882
+        },
+        {
+          "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+          "source": "x1-policy.txt",
+          "score": 0.6349850296974182
+        },
+        {
+          "chunk_id": "6a377e7343bf5814cbb2e331b324025d7b287683b5afcad4d858c30ccd6bd0b8",
+          "source": "x1-policy.txt",
+          "score": 0.3710263967514038
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "hybrid_rank": 1,
+          "score": 0.6477982179521103,
+          "selected": true
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "hybrid_rank": 3,
+          "score": 0.06548521078320749,
+          "selected": true
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "hybrid_rank": 2,
+          "score": 0.019681409040532987,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "query": "蓝牙版本是多少？",
+      "retrieval_s": 19.85749660000147,
+      "response_s": 20.69949309999356,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "7e5da8d45048219fac9ffce1c10673cb30c60eec426b52491ae31bfdf74115a2",
+            "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+            "parent_id": "891d44c2ac6fab7f66d1d62fed8aa53063a2954cc8045ea08af3fa98c00b68da",
+            "source": "x1-spec.docx",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "星桥 X1 标准版的无线连接为蓝牙 5.3。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-4",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 383,
+          "output_tokens": 16,
+          "total_tokens": 399,
+          "input_token_details": {
+            "cache_read": 128
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006337799990433268,
+      "top5": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6479799747467041
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6365379095077515
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.6354960203170776
+        },
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "source": "x1-spec.docx",
+          "score": 0.3672417402267456
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.3645944893360138
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 1,
+          "score": 0.0485862080370353,
+          "selected": true
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "hybrid_rank": 2,
+          "score": 0.02337531504012681,
+          "selected": true
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "hybrid_rank": 3,
+          "score": 0.0009584648438362855,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "星桥 X1 用的是蓝牙几代？",
+      "retrieval_s": 19.749005599995144,
+      "response_s": 20.573443299988867,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "7e5da8d45048219fac9ffce1c10673cb30c60eec426b52491ae31bfdf74115a2",
+            "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+            "parent_id": "891d44c2ac6fab7f66d1d62fed8aa53063a2954cc8045ea08af3fa98c00b68da",
+            "source": "x1-spec.docx",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "根据商品资料，星桥 X1 标准版的无线连接为蓝牙 5.3。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-5",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 389,
+          "output_tokens": 20,
+          "total_tokens": 409,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006402500002877787,
+      "top5": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.7103292942047119
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.6889039278030396
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.6884149312973022
+        },
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "source": "x1-spec.docx",
+          "score": 0.6759247183799744
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6754612326622009
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 1,
+          "score": 0.9906599756149459,
+          "selected": true
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "hybrid_rank": 2,
+          "score": 0.31331470498652875,
+          "selected": true
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "hybrid_rank": 3,
+          "score": 0.2924942431882805,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "query": "一只耳机能存多少毫安时的电？",
+      "retrieval_s": 19.484391899997718,
+      "response_s": 20.276453900005436,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "7e5da8d45048219fac9ffce1c10673cb30c60eec426b52491ae31bfdf74115a2",
+            "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+            "parent_id": "891d44c2ac6fab7f66d1d62fed8aa53063a2954cc8045ea08af3fa98c00b68da",
+            "source": "x1-spec.docx",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "根据商品资料，星桥 X1 标准版的电池容量为单只耳机 45 mAh，充电盒 500 mAh。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-6",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 407,
+          "output_tokens": 29,
+          "total_tokens": 436,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006297700005234219,
+      "top5": [
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.6773890256881714
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6597698330879211
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.6558674573898315
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.6422090530395508
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.6385958194732666
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 0.5,
+        "doc_recall5": 1.0,
+        "doc_rr5": 0.5,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 2,
+          "score": 0.09122006170987909,
+          "selected": true
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "hybrid_rank": 1,
+          "score": 0.0020033332861764124,
+          "selected": false
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "hybrid_rank": 3,
+          "score": 0.0017342079835090854,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "充电盒的电池容量是多少？",
+      "retrieval_s": 19.459733900002902,
+      "response_s": 20.08143750000454,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "7e5da8d45048219fac9ffce1c10673cb30c60eec426b52491ae31bfdf74115a2",
+            "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+            "parent_id": "891d44c2ac6fab7f66d1d62fed8aa53063a2954cc8045ea08af3fa98c00b68da",
+            "source": "x1-spec.docx",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "星桥 X1 标准版的电池容量为单只耳机 45 mAh，充电盒 500 mAh。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-7",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 404,
+          "output_tokens": 25,
+          "total_tokens": 429,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006194400004460476,
+      "top5": [
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.6654548645019531
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6518747806549072
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.6507763266563416
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.6235927939414978
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.36594825983047485
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 0.5,
+        "doc_recall5": 1.0,
+        "doc_rr5": 0.5,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 2,
+          "score": 0.07107366938018356,
+          "selected": true
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "hybrid_rank": 1,
+          "score": 0.0032730649706716308,
+          "selected": false
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "hybrid_rank": 3,
+          "score": 0.0007495314256624536,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "X1 耳机单只重量是多少？",
+      "retrieval_s": 19.515122999990126,
+      "response_s": 19.522496600009617,
+      "http": 200,
+      "body": {
+        "sources": [],
+        "agent": "sales",
+        "answer": "资料不足，请确认商品型号或联系人工核实。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-8",
+        "status": "completed"
+      },
+      "usage": {},
+      "search5_s": 0.0061516999994637445,
+      "top5": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.7109501361846924
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.6708555817604065
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.6701489090919495
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6642894148826599
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.6585398316383362
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": false,
+        "refused": true,
+        "valid_citations": 0,
+        "citations": 0,
+        "sources_complete": false,
+        "passed": false
+      },
+      "reranked": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 1,
+          "score": 0.9860979413749407,
+          "selected": true
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "hybrid_rank": 2,
+          "score": 0.16505408392910761,
+          "selected": true
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "hybrid_rank": 3,
+          "score": 0.007121428745735101,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "产品支持哪些认证？",
+      "retrieval_s": 19.82976310000231,
+      "response_s": 20.59426230000099,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "7e5da8d45048219fac9ffce1c10673cb30c60eec426b52491ae31bfdf74115a2",
+            "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+            "parent_id": "891d44c2ac6fab7f66d1d62fed8aa53063a2954cc8045ea08af3fa98c00b68da",
+            "source": "x1-spec.docx",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "星桥 X1 标准版的模拟音频认证代号为 DEMO-AUDIO。该代号用于演示资料核对，不代表任何真实市场的证书或准入许可。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-9",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 420,
+          "output_tokens": 34,
+          "total_tokens": 454,
+          "input_token_details": {
+            "cache_read": 256
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006008100011968054,
+      "top5": [
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "source": "x1-spec.docx",
+          "score": 0.6669762134552002
+        },
+        {
+          "chunk_id": "2dd49e7b56504fb1da380b04331822d8e9cdbe24c051898db1c13d43d75c51bb",
+          "source": "x1-policy.txt",
+          "score": 0.6614251136779785
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6303753852844238
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6200322508811951
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.37081170082092285
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "2dd49e7b56504fb1da380b04331822d8e9cdbe24c051898db1c13d43d75c51bb",
+          "hybrid_rank": 2,
+          "score": 0.0437727391740845,
+          "selected": true
+        },
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "hybrid_rank": 1,
+          "score": 0.016340128093601535,
+          "selected": true
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 3,
+          "score": 0.010013570623173138,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "query": "星桥 X1 的模拟音频认证代号是什么？",
+      "retrieval_s": 19.876442100008717,
+      "response_s": 20.57136950000131,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "7e5da8d45048219fac9ffce1c10673cb30c60eec426b52491ae31bfdf74115a2",
+            "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+            "parent_id": "891d44c2ac6fab7f66d1d62fed8aa53063a2954cc8045ea08af3fa98c00b68da",
+            "source": "x1-spec.docx",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "星桥 X1 标准版的模拟音频认证代号为 DEMO-AUDIO。该代号用于演示资料核对，不代表任何真实市场的证书或准入许可。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-10",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 427,
+          "output_tokens": 34,
+          "total_tokens": 461,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.00635020001209341,
+      "top5": [
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "source": "x1-spec.docx",
+          "score": 0.7647722363471985
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.7059534192085266
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.6799982190132141
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.679201602935791
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6703675389289856
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "hybrid_rank": 1,
+          "score": 0.9999251537724895,
+          "selected": true
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 2,
+          "score": 0.9455001256588014,
+          "selected": true
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "hybrid_rank": 3,
+          "score": 0.02527489813024264,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "query": "交货周期需要多久？",
+      "retrieval_s": 19.775977400000556,
+      "response_s": 20.68462770000042,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "36b2b8fc4cdd79c4afcb74c43c8d015f00f7a6874de2d10cc49d9f71fd20343e",
+            "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+            "parent_id": "765a855f1276d2706d0309e3753b4a999f570d65bf9bcd9eec11be0c51cb10f6",
+            "source": "x1-policy.txt",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "X1 标准版在订单确认后通常需要 7 至 10 个工作日备货。X1 定制版在客户签字确认样稿后通常需要 15 至 20 个工作日备货。上述周期均不含国际运输和目的地清关，不代表客户实际签收日期。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-11",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 738,
+          "output_tokens": 67,
+          "total_tokens": 805,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006151499997940846,
+      "top5": [
+        {
+          "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+          "source": "x1-policy.txt",
+          "score": 0.7005536556243896
+        },
+        {
+          "chunk_id": "6a377e7343bf5814cbb2e331b324025d7b287683b5afcad4d858c30ccd6bd0b8",
+          "source": "x1-policy.txt",
+          "score": 0.6929028630256653
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.6385929584503174
+        },
+        {
+          "chunk_id": "2dd49e7b56504fb1da380b04331822d8e9cdbe24c051898db1c13d43d75c51bb",
+          "source": "x1-policy.txt",
+          "score": 0.6302036643028259
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.3841935992240906
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+          "hybrid_rank": 1,
+          "score": 0.2546016227874352,
+          "selected": true
+        },
+        {
+          "chunk_id": "6a377e7343bf5814cbb2e331b324025d7b287683b5afcad4d858c30ccd6bd0b8",
+          "hybrid_rank": 2,
+          "score": 0.06524656576181369,
+          "selected": true
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "hybrid_rank": 3,
+          "score": 0.002050743539917378,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "定制版确认样稿后要备货多久？",
+      "retrieval_s": 19.702397600005497,
+      "response_s": 21.064538799997536,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "36b2b8fc4cdd79c4afcb74c43c8d015f00f7a6874de2d10cc49d9f71fd20343e",
+            "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+            "parent_id": "765a855f1276d2706d0309e3753b4a999f570d65bf9bcd9eec11be0c51cb10f6",
+            "source": "x1-policy.txt",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "X1 标准版在订单确认后通常需要 7 至 10 个工作日备货。X1 定制版在客户签字确认样稿后通常需要 15 至 20 个工作日备货。上述周期均不含国际运输和目的地清关，不代表客户实际签收日期。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-12",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 744,
+          "output_tokens": 67,
+          "total_tokens": 811,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.0061332999903243035,
+      "top5": [
+        {
+          "chunk_id": "6a377e7343bf5814cbb2e331b324025d7b287683b5afcad4d858c30ccd6bd0b8",
+          "source": "x1-policy.txt",
+          "score": 0.7470352053642273
+        },
+        {
+          "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+          "source": "x1-policy.txt",
+          "score": 0.7373532652854919
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.6836599707603455
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.6808209419250488
+        },
+        {
+          "chunk_id": "2dd49e7b56504fb1da380b04331822d8e9cdbe24c051898db1c13d43d75c51bb",
+          "source": "x1-policy.txt",
+          "score": 0.38237953186035156
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 0.5,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+          "hybrid_rank": 2,
+          "score": 0.9926541734255229,
+          "selected": true
+        },
+        {
+          "chunk_id": "6a377e7343bf5814cbb2e331b324025d7b287683b5afcad4d858c30ccd6bd0b8",
+          "hybrid_rank": 1,
+          "score": 0.9898695883364156,
+          "selected": true
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "hybrid_rank": 3,
+          "score": 0.2228692322460254,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "query": "整箱能装几套？",
+      "retrieval_s": 19.42677069999627,
+      "response_s": 20.015824899994186,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "36b2b8fc4cdd79c4afcb74c43c8d015f00f7a6874de2d10cc49d9f71fd20343e",
+            "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+            "parent_id": "f556ff3c5be10428a243d024e65e138d27a690f6e89310da85486e5928f7511c",
+            "source": "x1-policy.txt",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "标准外箱装 50 套。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-13",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 390,
+          "output_tokens": 9,
+          "total_tokens": 399,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006085600005462766,
+      "top5": [
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.6721724271774292
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.6305899620056152
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6278066635131836
+        },
+        {
+          "chunk_id": "a88b21467d1ac766984e58fb26f7bdf81c44439da76f58c8775bedd9609d28b4",
+          "source": "x1-policy.txt",
+          "score": 0.6197582483291626
+        },
+        {
+          "chunk_id": "6a377e7343bf5814cbb2e331b324025d7b287683b5afcad4d858c30ccd6bd0b8",
+          "source": "x1-policy.txt",
+          "score": 0.36135584115982056
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "hybrid_rank": 1,
+          "score": 0.8771614645569953,
+          "selected": true
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "hybrid_rank": 2,
+          "score": 0.004700060535050779,
+          "selected": false
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "hybrid_rank": 3,
+          "score": 0.0004424872819840241,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "XQ-X1 怎么重新配对？",
+      "retrieval_s": 19.452798400001484,
+      "response_s": 20.04136639999342,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "2af70bc546dc4f2e9bda1366631dd611cbc29955f01ce1631694b805d1722e33",
+            "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+            "parent_id": "06a800b8ca4c4828ebf3f0241055678d5de9935b080f1b18e6aad3cd648f0236",
+            "source": "x1-manual.pdf",
+            "page": 1
+          }
+        ],
+        "agent": "sales",
+        "answer": "若列表中找不到耳机，请在原设备上删除已保存的 XQ-X1 记录。将耳机放回盒中并打开盒盖，长按盒背按键 8 秒后重新搜索。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-14",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 395,
+          "output_tokens": 44,
+          "total_tokens": 439,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006137300006230362,
+      "top5": [
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.7089093327522278
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6622686982154846
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6543598175048828
+        },
+        {
+          "chunk_id": "2dd49e7b56504fb1da380b04331822d8e9cdbe24c051898db1c13d43d75c51bb",
+          "source": "x1-policy.txt",
+          "score": 0.3827360272407532
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.37959134578704834
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 1,
+        "citations": 1,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "hybrid_rank": 1,
+          "score": 0.8133125560180025,
+          "selected": true
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 2,
+          "score": 0.02433019008767565,
+          "selected": true
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "hybrid_rank": 3,
+          "score": 0.008881675100847034,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "X1 标准版的蓝牙版本和模拟认证代号是什么？",
+      "retrieval_s": 19.639151299998048,
+      "response_s": 20.75186790000589,
+      "http": 200,
+      "body": {
+        "sources": [
+          {
+            "document_id": "7e5da8d45048219fac9ffce1c10673cb30c60eec426b52491ae31bfdf74115a2",
+            "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+            "parent_id": "891d44c2ac6fab7f66d1d62fed8aa53063a2954cc8045ea08af3fa98c00b68da",
+            "source": "x1-spec.docx",
+            "page": null
+          },
+          {
+            "document_id": "7e5da8d45048219fac9ffce1c10673cb30c60eec426b52491ae31bfdf74115a2",
+            "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+            "parent_id": "891d44c2ac6fab7f66d1d62fed8aa53063a2954cc8045ea08af3fa98c00b68da",
+            "source": "x1-spec.docx",
+            "page": null
+          }
+        ],
+        "agent": "sales",
+        "answer": "星桥 X1 标准版的无线连接为蓝牙 5.3。星桥 X1 标准版的模拟音频认证代号为 DEMO-AUDIO。该代号用于演示资料核对，不代表任何真实市场的证书或准入许可。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-15",
+        "status": "completed"
+      },
+      "usage": {
+        "deepseek-flash": {
+          "input_tokens": 460,
+          "output_tokens": 50,
+          "total_tokens": 510,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {}
+        }
+      },
+      "search5_s": 0.006242600007681176,
+      "top5": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.7124359607696533
+        },
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "source": "x1-spec.docx",
+          "score": 0.7045004367828369
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6818439364433289
+        },
+        {
+          "chunk_id": "2dd49e7b56504fb1da380b04331822d8e9cdbe24c051898db1c13d43d75c51bb",
+          "source": "x1-policy.txt",
+          "score": 0.6701869964599609
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.3991270065307617
+        }
+      ],
+      "metrics": {
+        "recall5": 1.0,
+        "rr5": 1.0,
+        "doc_recall5": 1.0,
+        "doc_rr5": 1.0,
+        "answer_correct": true,
+        "refused": false,
+        "valid_citations": 2,
+        "citations": 2,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "hybrid_rank": 2,
+          "score": 0.9974688886906717,
+          "selected": true
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 1,
+          "score": 0.9710742821322725,
+          "selected": true
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "hybrid_rank": 3,
+          "score": 0.9281487332504805,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "query": "星桥 X1 的单价是多少？",
+      "retrieval_s": 20.189362899996922,
+      "response_s": 20.19575949999853,
+      "http": 200,
+      "body": {
+        "sources": [],
+        "agent": "sales",
+        "answer": "资料不足，请确认商品型号或联系人工核实。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-16",
+        "status": "completed"
+      },
+      "usage": {},
+      "search5_s": 0.006328999996185303,
+      "top5": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6923983693122864
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.6818616986274719
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6812968254089355
+        },
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "source": "x1-spec.docx",
+          "score": 0.661408543586731
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.38052740693092346
+        }
+      ],
+      "metrics": {
+        "recall5": null,
+        "rr5": null,
+        "doc_recall5": null,
+        "doc_rr5": null,
+        "answer_correct": true,
+        "refused": true,
+        "valid_citations": 0,
+        "citations": 0,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "hybrid_rank": 3,
+          "score": 0.8621196531439876,
+          "selected": true
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 1,
+          "score": 0.16184943726558834,
+          "selected": true
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "hybrid_rank": 2,
+          "score": 0.011072160183234295,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "query": "星桥 X1 的质保期限是几年？",
+      "retrieval_s": 19.755406000011135,
+      "response_s": 19.761173399994732,
+      "http": 200,
+      "body": {
+        "sources": [],
+        "agent": "sales",
+        "answer": "资料不足，请确认商品型号或联系人工核实。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-17",
+        "status": "completed"
+      },
+      "usage": {},
+      "search5_s": 0.006213200002093799,
+      "top5": [
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.6938060522079468
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6829383969306946
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6680786609649658
+        },
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "source": "x1-spec.docx",
+          "score": 0.6673717498779297
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.6593019366264343
+        }
+      ],
+      "metrics": {
+        "recall5": null,
+        "rr5": null,
+        "doc_recall5": null,
+        "doc_rr5": null,
+        "answer_correct": true,
+        "refused": true,
+        "valid_citations": 0,
+        "citations": 0,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "hybrid_rank": 1,
+          "score": 0.021004365732508596,
+          "selected": true
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "hybrid_rank": 3,
+          "score": 0.016979992237318317,
+          "selected": true
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 2,
+          "score": 0.009936418705946226,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "耳机的防水等级是 IPX 几？",
+      "retrieval_s": 19.64313320000656,
+      "response_s": 19.649257800003397,
+      "http": 200,
+      "body": {
+        "sources": [],
+        "agent": "sales",
+        "answer": "资料不足，请确认商品型号或联系人工核实。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-18",
+        "status": "completed"
+      },
+      "usage": {},
+      "search5_s": 0.006151000008685514,
+      "top5": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6605621576309204
+        },
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "source": "x1-policy.txt",
+          "score": 0.6403362154960632
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.6401921510696411
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.6257278919219971
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.3622884452342987
+        }
+      ],
+      "metrics": {
+        "recall5": null,
+        "rr5": null,
+        "doc_recall5": null,
+        "doc_rr5": null,
+        "answer_correct": true,
+        "refused": true,
+        "valid_citations": 0,
+        "citations": 0,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "e2a5a779d3c137210897f3938ecc5254c3afed13bf3b90d4f7e4a96d50a72f0f",
+          "hybrid_rank": 2,
+          "score": 0.0010005044009099887,
+          "selected": false
+        },
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 1,
+          "score": 0.0005815576348560962,
+          "selected": false
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "hybrid_rank": 3,
+          "score": 0.0003740956047302422,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "星桥 X2 的蓝牙版本是多少？",
+      "retrieval_s": 19.438654100013082,
+      "response_s": 19.44500629999675,
+      "http": 200,
+      "body": {
+        "sources": [],
+        "agent": "sales",
+        "answer": "资料不足，请确认商品型号或联系人工核实。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-19",
+        "status": "completed"
+      },
+      "usage": {},
+      "search5_s": 0.006297599989920855,
+      "top5": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6897651553153992
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.6752414107322693
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.6716228127479553
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6669241786003113
+        },
+        {
+          "chunk_id": "42fb59cfd31fa2db0a480d3ef2d920104639540021aeaeb6b1bd18bfbe177771",
+          "source": "x1-spec.docx",
+          "score": 0.6585398316383362
+        }
+      ],
+      "metrics": {
+        "recall5": null,
+        "rr5": null,
+        "doc_recall5": null,
+        "doc_rr5": null,
+        "answer_correct": true,
+        "refused": true,
+        "valid_citations": 0,
+        "citations": 0,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 1,
+          "score": 0.4826729566755034,
+          "selected": true
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "hybrid_rank": 3,
+          "score": 0.008711384457705508,
+          "selected": false
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "hybrid_rank": 2,
+          "score": 0.006192990157855187,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "query": "X1 和 X3 的电池容量分别是多少？",
+      "retrieval_s": 19.052880600007484,
+      "response_s": 19.058751999997185,
+      "http": 200,
+      "body": {
+        "sources": [],
+        "agent": "sales",
+        "answer": "资料不足，请确认商品型号或联系人工核实。",
+        "details": {
+          "topic": "product",
+          "minimum_order_quantity": null
+        },
+        "session_id": "eval-20",
+        "status": "completed"
+      },
+      "usage": {},
+      "search5_s": 0.006226600002264604,
+      "top5": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "source": "x1-spec.docx",
+          "score": 0.6635388731956482
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "source": "x1-manual.pdf",
+          "score": 0.6535459160804749
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "source": "x1-policy.txt",
+          "score": 0.6338452100753784
+        },
+        {
+          "chunk_id": "22fad735cd7890459cdd681cc8422376f726cced933376e07b16270d66a1fc7a",
+          "source": "x1-policy.txt",
+          "score": 0.6324948072433472
+        },
+        {
+          "chunk_id": "d1758bad21e1f6bee6f12f607560bd82a7ca45ca98802086ecd19e66b77fd543",
+          "source": "x1-manual.pdf",
+          "score": 0.3691273629665375
+        }
+      ],
+      "metrics": {
+        "recall5": null,
+        "rr5": null,
+        "doc_recall5": null,
+        "doc_rr5": null,
+        "answer_correct": true,
+        "refused": true,
+        "valid_citations": 0,
+        "citations": 0,
+        "sources_complete": true,
+        "passed": true
+      },
+      "reranked": [
+        {
+          "chunk_id": "61447ca8b57bd6288d0252eed3e0851304c8b730aaba06768192402c8e3ebf3e",
+          "hybrid_rank": 1,
+          "score": 0.1350038365127029,
+          "selected": true
+        },
+        {
+          "chunk_id": "b2efe240ef8f93e2db7dee5dbabd65ec3c9e02448211c16cbe2a95a880786145",
+          "hybrid_rank": 3,
+          "score": 0.010611421330238862,
+          "selected": true
+        },
+        {
+          "chunk_id": "6b35c77bbe8da2e55490a8c497fd69f6d70752252470f2a0411f8cb5ae49b282",
+          "hybrid_rank": 2,
+          "score": 0.007489624898808396,
+          "selected": false
+        }
+      ]
+    }
+  ],
+  "batch_encode_s": 9.741526199999498,
+  "summary": {
+    "samples": 20,
+    "answerable": 15,
+    "unanswerable": 5,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.8666666666666667,
+    "document_recall_at_5": 1.0,
+    "document_mrr_at_5": 0.9,
+    "correct_answers": 14,
+    "correct_refusals": 5,
+    "false_refusals": 1,
+    "valid_citations": 15,
+    "citations": 15,
+    "fully_cited": 14,
+    "passed": 19,
+    "retrieval_calls": 20,
+    "mean_retrieval_s": 19.758368610000616,
+    "mean_response_s": 20.373526824999136,
+    "mean_search5_s": 0.006898665001790505,
+    "usage_records": 14,
+    "tokens": {
+      "input_tokens": 7082,
+      "output_tokens": 452,
+      "total_tokens": 7534
+    }
+  }
+}

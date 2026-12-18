@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" width="1000" height="610" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<title>商品证据如何进入回答</title>
+<defs>
+<marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z" fill="#527292"/>
+</marker>
+</defs>
+<rect width="1000" height="610" rx="17" fill="#f4f8fc"/>
+<text x="28" y="42" font-size="25" text-anchor="start" font-weight="700" fill="#123352">商品证据如何进入回答</text>
+<text x="970" y="40" font-size="15" text-anchor="end" font-weight="700" fill="#187971">02   /   SALES RETRIEVAL</text>
+<rect x="26" y="66" width="276" height="76" rx="12" fill="#ffffff" stroke="#c4d2df"/>
+<text x="164" y="97" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">离线文档处理</text>
+<text x="164" y="124" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">PDF / DOCX / TXT · 父子分块</text>
+<path d="M302 104H357" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="360" y="66" width="280" height="76" rx="12" fill="#ffffff" stroke="#c4d2df"/>
+<text x="500" y="97" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">BGE-M3 编码子块</text>
+<text x="500" y="124" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">Dense 1024 维 + Sparse</text>
+<path d="M640 104H695" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="698" y="66" width="276" height="76" rx="12" fill="#e3edff" stroke="#a4bff0"/>
+<text x="836" y="97" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">Milvus Lite</text>
+<text x="836" y="124" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">双向量 · 父块正文 · 来源</text>
+<path d="M836 142V273H765" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="26" y="213" width="242" height="76" rx="12" fill="#ffffff" stroke="#c4d2df"/>
+<text x="147" y="244" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">Sales 商品问题</text>
+<text x="147" y="271" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">规范化 → BGE-M3</text>
+<path d="M268 251H295V210H318" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M268 251H295V310H318" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="320" y="172" width="200" height="76" rx="12" fill="#dff6f1" stroke="#72c7b5"/>
+<text x="420" y="203" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">Dense</text>
+<text x="420" y="230" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">COSINE · Top 5</text>
+<rect x="320" y="272" width="200" height="76" rx="12" fill="#dff6f1" stroke="#72c7b5"/>
+<text x="420" y="303" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">Sparse</text>
+<text x="420" y="330" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">IP · Top 5</text>
+<path d="M520 210H552V247H582" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M520 310H552V270H582" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="585" y="220" width="179" height="76" rx="12" fill="#e3edff" stroke="#a4bff0"/>
+<text x="674.5" y="251" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">WeightedRanker</text>
+<text x="674.5" y="278" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">等权融合 · 取 3 条</text>
+<path d="M674 296V364H836V392" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="698" y="394" width="276" height="76" rx="12" fill="#ffffff" stroke="#c4d2df"/>
+<text x="836" y="425" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">BGE-Reranker</text>
+<text x="836" y="452" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">精排 · Top N 与阈值过滤</text>
+<path d="M698 432H643" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="360" y="394" width="280" height="76" rx="12" fill="#ffffff" stroke="#c4d2df"/>
+<text x="500" y="425" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">父块回溯</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">核对来源 · 按 parent_id 去重</text>
+<path d="M360 432H305" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="26" y="394" width="276" height="76" rx="12" fill="#e3edff" stroke="#a4bff0"/>
+<text x="164" y="425" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">证据是否充分？</text>
+<text x="164" y="452" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">型号 · 字段值 · 适用版本</text>
+<path d="M164 470V506" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="26" y="508" width="276" height="76" rx="12" fill="#fff1df" stroke="#edbe84"/>
+<text x="164" y="539" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">资料不足</text>
+<text x="164" y="566" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">不调用生成模型 · 空引用</text>
+<path d="M302 454H330V546H357" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="360" y="508" width="280" height="76" rx="12" fill="#dff6f1" stroke="#72c7b5"/>
+<text x="500" y="539" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">DeepSeek 受限生成</text>
+<text x="500" y="566" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">父块上下文 · 候选回答校验</text>
+<path d="M640 546H695" fill="none" stroke="#527292" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="698" y="508" width="276" height="76" rx="12" fill="#dff6f1" stroke="#72c7b5"/>
+<text x="836" y="539" font-size="21" text-anchor="middle" font-weight="700" fill="#112f4f">回答与来源</text>
+<text x="836" y="566" font-size="16" text-anchor="middle" font-weight="500" fill="#35536a">服务端从命中子块绑定引用</text>
+<text x="187" y="495" font-size="16" text-anchor="middle" font-weight="500" fill="#173355">否</text>
+<text x="349" y="491" font-size="16" text-anchor="middle" font-weight="500" fill="#173355">是</text>
+</svg>
